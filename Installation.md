@@ -6,4 +6,8 @@
     b. pandas(http://pandas.pydata.org/pandas-docs/stable/install.html)
     c. statsmodels (http://statsmodels.sourceforge.net/devel/install.html)
 
-Once you complete all installation, open your OS command prompt and switch to "~mediamixmodeling/reportinsterface/mmmdash"
+Once you complete all installation, Start mongoDB and open your OS command prompt and switch to "~mediamixmodeling/reportinsterface/mmmdash". Execute following commands 
+a. Update all node dependencies 
+   $npm install
+b. Run Application
+   $npm start
