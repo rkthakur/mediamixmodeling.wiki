@@ -11,14 +11,14 @@ The cost of media measurement must be affordable to brand. The industry need mor
 The new entrants, specially technologists, in the field of media measurement need a simple tool to understand and explore how basic Media Mix Modeling works. This tool can be used as sandbox to innovate new possibilities in the emerging media that can help brand to shift to human centric marketing.
 
 I propose to build a tool for basic MMM through this repository with following features: 
--1. Web based responsive application built on top of latest technology stack 
-    * Frontend Reactive framework - Node.js, Express
-    * NoSQL DB - MongoDB 
-    * Server Side - Node.js 
-    * Data analysis - Python 
--2. Ability to upload Volumetric data in CSV format for Media Mix Modeling 
--3. Ability to plot Area and line chart to show relationship between media and sales data 
--4. Ability to edit uploaded volumetric data. 
--5. NoOps and micro services principles will be followed in system design and Architecture.
+* -1. Web based responsive application built on top of latest technology stack 
+*     * Frontend Reactive framework - Node.js, Express
+*     * NoSQL DB - MongoDB 
+*     * Server Side - Node.js 
+*     * Data analysis - Python 
+* -2. Ability to upload Volumetric data in CSV format for Media Mix Modeling 
+* -3. Ability to plot Area and line chart to show relationship between media and sales data 
+* -4. Ability to edit uploaded volumetric data. 
+* -5. NoOps and micro services principles will be followed in system design and Architecture.
 
 More to come soon....
