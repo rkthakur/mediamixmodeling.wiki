@@ -20,6 +20,5 @@ I propose to build a tool for basic MMM through this repository with following f
 * 3. Ability to plot Area and line chart to show relationship between media and sales data 
 * 4. Ability to edit uploaded volumetric data. 
 * 5. NoOps and micro services principles will be followed in system design and Architecture.
-
-Installation instrcution 
+ 
 [Installation Instructions](https://github.com/rkthakur/mediamixmodeling/wiki/Installation)
